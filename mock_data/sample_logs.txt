@@ -1,0 +1,150 @@
+2026-12-01T08:06:00Z DC-01 web-proxy: user=reem.alharbi src=10.19.48.94 GET https://intranet.local/portal 200
+2026-12-01T08:08:00Z WS-FIN-01 sshd[4374]: Accepted password for user=sara.alshehri from 10.25.32.145 port 22
+2026-12-01T08:17:00Z SRV-FILE-01 sshd[8474]: Accepted password for user=khalid.alshehri from 10.178.179.153 port 22
+2026-12-01T08:20:00Z DC-01 CRM: customer callback scheduled phone=+966 55 965 6608 agent user=lama.alotaibi
+2026-12-01T08:27:00Z SRV-FILE-01 mail-gw: delivered message to reem.alqahtani@company.sa from fahad.alqahtani@company.sa
+2026-12-01T08:39:00Z WS-IT-03 HR-App: employee record viewed national_id=2593255667 by user=fahad.alharbi src=10.53.185.38
+2026-12-01T08:44:00Z WS-HR-07 HR-App: employee record viewed national_id=2269846706 by user=yousef.alshehri src=10.115.178.245
+2026-12-01T08:51:00Z WS-HR-07 sshd[8624]: Accepted password for user=mohammed.alghamdi from 10.44.65.8 port 22
+2026-12-01T09:03:00Z DC-01 HR-App: employee record viewed national_id=1711610654 by user=abdullah.aldosari src=10.212.66.137
+2026-12-01T09:09:00Z SRV-FILE-01 web-proxy: user=lama.alzahrani src=10.178.141.116 GET https://intranet.local/portal 200
+2026-12-01T09:20:00Z WS-FIN-01 HR-App: employee record viewed national_id=2540365097 by user=fahad.aldosari src=10.132.206.87
+2026-12-01T09:23:00Z WS-HR-07 mail-gw: delivered message to lama.almutairi@company.sa from reem.alqahtani@company.sa
+2026-12-01T09:32:00Z SRV-DB-02 web-proxy: user=noura.almutairi src=10.129.91.70 GET https://intranet.local/portal 200
+2026-12-01T09:33:00Z FW-EDGE firewall: ALLOW src=10.15.43.171 user=reem.alghamdi dst=203.144.124.178 dport=443 bytes_out=2000000000 note=upload contains customer phone=+966501203393 national_id=2213026270
+2026-12-01T09:35:00Z WS-FIN-01 web-proxy: user=yousef.alharbi src=10.101.11.77 GET https://intranet.local/portal 200
+2026-12-01T09:37:00Z DC-01 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.13.9.161 proto=SMB
+2026-12-01T09:37:05Z DC-01 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.175.125.126 proto=SMB
+2026-12-01T09:37:10Z SRV-DB-02 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.1.233.205 proto=SMB
+2026-12-01T09:37:15Z WS-FIN-01 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.192.47.169 proto=SMB
+2026-12-01T09:37:20Z DC-01 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.17.242.65 proto=SMB
+2026-12-01T09:37:25Z WS-FIN-01 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.217.135.61 proto=SMB
+2026-12-01T09:37:30Z WS-IT-03 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.194.105.60 proto=SMB
+2026-12-01T09:37:35Z WS-IT-03 winlog EventID=4624 LogonType=3 user=mohammed.aldosari src=10.164.184.246 dst=10.167.235.127 proto=SMB
+2026-12-01T09:44:00Z FW-EDGE firewall: ALLOW src=10.20.75.85 user=ahmed.alzahrani dst=185.155.68.4 dport=443 bytes_out=2775000000 note=upload contains customer phone=0502666254 national_id=1953042059
+2026-12-01T09:49:00Z SRV-DB-02 mail-gw: delivered message to sara.alqahtani@company.sa from fahad.alotaibi@company.sa
+2026-12-01T09:54:00Z SRV-DB-02 mail-gw: delivered message to reem.aldosari@company.sa from mohammed.alharbi@company.sa
+2026-12-01T10:02:00Z SRV-DB-02 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.190.133.104 proto=SMB
+2026-12-01T10:02:05Z WS-IT-03 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.62.154.124 proto=SMB
+2026-12-01T10:02:10Z DC-01 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.172.201.31 proto=SMB
+2026-12-01T10:02:15Z WS-HR-07 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.165.82.20 proto=SMB
+2026-12-01T10:02:20Z WS-HR-07 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.129.254.141 proto=SMB
+2026-12-01T10:02:25Z WS-HR-07 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.116.170.195 proto=SMB
+2026-12-01T10:02:30Z SRV-FILE-01 winlog EventID=4624 LogonType=3 user=khalid.alotaibi src=10.44.241.107 dst=10.110.71.141 proto=SMB
+2026-12-01T10:06:00Z SRV-DB-02 web-proxy: user=fahad.alshehri src=10.143.46.82 GET https://intranet.local/portal 200
+2026-12-01T10:07:00Z DC-01 sshd[8670]: Accepted password for user=abdullah.almutairi from 10.1.37.101 port 22
+2026-12-01T10:09:00Z SRV-DB-02 HR-App: employee record viewed national_id=2684229730 by user=yousef.alzahrani src=10.100.133.58
+2026-12-01T10:15:00Z WS-HR-07 HR-App: employee record viewed national_id=1428166849 by user=sara.alharbi src=10.205.149.190
+2026-12-01T10:27:00Z WS-IT-03 web-proxy: user=mohammed.alqahtani src=10.239.84.85 GET https://intranet.local/portal 200
+2026-12-01T10:33:00Z WS-FIN-01 HR-App: employee record viewed national_id=1278329627 by user=abdullah.alharbi src=10.162.210.64
+2026-12-01T10:45:00Z SRV-FILE-01 sshd[3174]: Accepted password for user=reem.alotaibi from 10.234.220.209 port 22
+2026-12-01T10:52:00Z SRV-DB-02 HR-App: employee record viewed national_id=2537122185 by user=abdullah.alghamdi src=10.60.68.107
+2026-12-01T10:56:00Z WS-FIN-01 HR-App: employee record viewed national_id=2516760673 by user=khalid.alharbi src=10.225.150.60
+2026-12-01T11:07:00Z SRV-FILE-01 HR-App: employee record viewed national_id=1601642393 by user=yousef.alotaibi src=10.20.104.9
+2026-12-01T11:10:00Z WS-IT-03 HR-App: employee record viewed national_id=2063512591 by user=mohammed.aldosari src=10.148.186.118
+2026-12-01T11:12:00Z SRV-FILE-01 web-proxy: user=yousef.alghamdi src=10.164.113.159 GET https://intranet.local/portal 200
+2026-12-01T11:19:00Z WS-FIN-01 sshd[1057]: Accepted password for user=khalid.almutairi from 10.129.224.46 port 22
+2026-12-01T11:21:00Z WS-HR-07 sshd[4622]: Accepted password for user=mohammed.alzahrani from 10.34.251.74 port 22
+2026-12-01T11:30:00Z FW-EDGE firewall: ALLOW src=10.65.201.189 user=abdullah.alqahtani dst=185.135.192.254 dport=443 bytes_out=2311000000 note=upload contains customer phone=0553741708 national_id=2695630016
+2026-12-01T11:37:00Z WS-HR-07 CRM: customer callback scheduled phone=+966574016289 agent user=khalid.alharbi
+2026-12-01T11:43:00Z DC-01 CRM: customer callback scheduled phone=0564650697 agent user=yousef.almutairi
+2026-12-01T11:44:00Z SRV-DB-02 HR-App: employee record viewed national_id=2725475269 by user=reem.almutairi src=10.21.231.45
+2026-12-01T11:50:00Z WS-FIN-01 CRM: customer callback scheduled phone=+966501600087 agent user=reem.almutairi
+2026-12-01T12:01:00Z SRV-DB-02 sudo: user=mohammed.alzahrani : TTY=pts/0 ; COMMAND=/bin/bash ; contact mohammed.alzahrani@company.sa
+2026-12-01T12:05:00Z WS-IT-03 sshd[5708]: Accepted password for user=ahmed.alharbi from 10.244.44.212 port 22
+2026-12-01T12:14:00Z WS-FIN-01 mail-gw: delivered message to mohammed.alotaibi@company.sa from ahmed.alshehri@company.sa
+2026-12-01T12:20:00Z SRV-DB-02 sudo: user=mohammed.aldosari : TTY=pts/0 ; COMMAND=/bin/bash ; contact mohammed.aldosari@company.sa
+2026-12-01T12:31:00Z WS-IT-03 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.60.235.33 proto=SMB
+2026-12-01T12:31:05Z DC-01 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.153.17.90 proto=SMB
+2026-12-01T12:31:10Z DC-01 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.84.79.223 proto=SMB
+2026-12-01T12:31:15Z SRV-FILE-01 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.170.165.44 proto=SMB
+2026-12-01T12:31:20Z SRV-FILE-01 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.113.131.149 proto=SMB
+2026-12-01T12:31:25Z WS-HR-07 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.33.171.119 proto=SMB
+2026-12-01T12:31:30Z WS-IT-03 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.227.121.130 proto=SMB
+2026-12-01T12:31:35Z WS-HR-07 winlog EventID=4624 LogonType=3 user=lama.alghamdi src=10.78.134.110 dst=10.69.154.194 proto=SMB
+2026-12-01T12:43:00Z WS-HR-07 HR-App: employee record viewed national_id=2929916111 by user=yousef.alghamdi src=10.186.79.250
+2026-12-01T12:55:00Z WS-IT-03 HR-App: employee record viewed national_id=2866865211 by user=noura.almutairi src=10.6.72.66
+2026-12-01T13:03:00Z SRV-DB-02 sudo: user=lama.alghamdi : TTY=pts/0 ; COMMAND=/bin/bash ; contact lama.alghamdi@company.sa
+2026-12-01T13:14:00Z WS-FIN-01 sshd[1624]: Accepted password for user=ahmed.aldosari from 10.213.250.233 port 22
+2026-12-01T13:19:00Z SRV-DB-02 HR-App: employee record viewed national_id=2952832178 by user=reem.alharbi src=10.4.38.108
+2026-12-01T13:24:00Z WS-HR-07 CRM: customer callback scheduled phone=+966 59 808 9718 agent user=fahad.almutairi
+2026-12-01T13:25:00Z DC-01 sshd[2663]: Accepted password for user=sara.alqahtani from 10.168.150.65 port 22
+2026-12-01T13:30:00Z WS-HR-07 HR-App: employee record viewed national_id=1136424496 by user=fahad.almutairi src=10.127.29.124
+2026-12-01T13:38:00Z WS-HR-07 sshd[6547]: Accepted password for user=fahad.alharbi from 10.55.212.161 port 22
+2026-12-01T13:45:00Z WS-FIN-01 CRM: customer callback scheduled phone=0568419081 agent user=reem.alharbi
+2026-12-01T13:57:00Z WS-FIN-01 sshd[8056]: Accepted password for user=noura.alghamdi from 10.108.17.82 port 22
+2026-12-01T14:08:00Z SRV-FILE-01 HR-App: employee record viewed national_id=1937617254 by user=mohammed.alzahrani src=10.223.62.34
+2026-12-01T14:13:00Z SRV-DB-02 web-proxy: user=yousef.alghamdi src=10.246.249.156 GET https://intranet.local/portal 200
+2026-12-01T14:23:00Z WS-IT-03 HR-App: employee record viewed national_id=1321977218 by user=yousef.aldosari src=10.250.126.97
+2026-12-01T14:27:00Z WS-IT-03 web-proxy: user=sara.alotaibi src=10.156.29.174 GET https://intranet.local/portal 200
+2026-12-01T14:31:00Z SRV-DB-02 sudo: user=khalid.alqahtani : TTY=pts/0 ; COMMAND=/bin/bash ; contact khalid.alqahtani@company.sa
+2026-12-01T14:37:00Z WS-FIN-01 CRM: customer callback scheduled phone=+966539300374 agent user=mohammed.alghamdi
+2026-12-01T14:48:00Z DC-01 mail-gw: delivered message to mohammed.alqahtani@company.sa from reem.alghamdi@company.sa
+2026-12-01T14:58:00Z SRV-FILE-01 mail-gw: delivered message to mohammed.almutairi@company.sa from reem.alghamdi@company.sa
+2026-12-01T15:04:00Z WS-FIN-01 mail-gw: delivered message to abdullah.alqahtani@company.sa from fahad.almutairi@company.sa
+2026-12-01T15:06:00Z SRV-DB-02 CRM: customer callback scheduled phone=+966549251177 agent user=sara.alshehri
+2026-12-01T15:08:00Z DC-01 web-proxy: user=yousef.almutairi src=10.195.140.45 GET https://intranet.local/portal 200
+2026-12-01T15:20:00Z WS-FIN-01 web-proxy: user=yousef.alharbi src=10.92.228.248 GET https://intranet.local/portal 200
+2026-12-01T15:25:00Z SRV-DB-02 sudo: user=lama.alzahrani : TTY=pts/0 ; COMMAND=/bin/bash ; contact lama.alzahrani@company.sa
+2026-12-01T15:37:00Z WS-FIN-01 HR-App: employee record viewed national_id=1185226439 by user=khalid.alqahtani src=10.184.91.12
+2026-12-01T15:41:00Z SRV-FILE-01 CRM: customer callback scheduled phone=0579688806 agent user=reem.alshehri
+2026-12-01T15:46:00Z WS-FIN-01 CRM: customer callback scheduled phone=0558952772 agent user=ahmed.alqahtani
+2026-12-01T15:58:00Z DC-01 sshd[5975]: Accepted password for user=reem.alzahrani from 10.141.187.118 port 22
+2026-12-01T16:07:00Z SRV-FILE-01 web-proxy: user=abdullah.alshehri src=10.189.55.134 GET https://intranet.local/portal 200
+2026-12-01T16:14:00Z SRV-FILE-01 sshd[5719]: Accepted password for user=noura.alqahtani from 10.98.231.178 port 22
+2026-12-01T16:15:00Z SRV-DB-02 sudo: user=noura.alotaibi : TTY=pts/0 ; COMMAND=/bin/bash ; contact noura.alotaibi@company.sa
+2026-12-01T16:24:00Z WS-FIN-01 mail-gw: delivered message to reem.aldosari@company.sa from mohammed.alzahrani@company.sa
+2026-12-01T16:36:00Z DC-01 mail-gw: delivered message to lama.aldosari@company.sa from sara.aldosari@company.sa
+2026-12-01T16:47:00Z WS-HR-07 CRM: customer callback scheduled phone=0573120953 agent user=lama.alghamdi
+2026-12-01T16:54:00Z DC-01 winlog EventID=4624 LogonType=3 user=ahmed.almutairi src=10.228.202.150 dst=10.62.127.58 proto=SMB
+2026-12-01T16:54:05Z WS-FIN-01 winlog EventID=4624 LogonType=3 user=ahmed.almutairi src=10.228.202.150 dst=10.41.88.81 proto=SMB
+2026-12-01T16:54:10Z WS-FIN-01 winlog EventID=4624 LogonType=3 user=ahmed.almutairi src=10.228.202.150 dst=10.231.233.78 proto=SMB
+2026-12-01T16:54:15Z SRV-FILE-01 winlog EventID=4624 LogonType=3 user=ahmed.almutairi src=10.228.202.150 dst=10.155.129.246 proto=SMB
+2026-12-01T16:54:20Z SRV-FILE-01 winlog EventID=4624 LogonType=3 user=ahmed.almutairi src=10.228.202.150 dst=10.244.34.63 proto=SMB
+2026-12-01T17:05:00Z WS-HR-07 mail-gw: delivered message to yousef.alzahrani@company.sa from mohammed.alghamdi@company.sa
+2026-12-01T17:08:00Z WS-IT-03 CRM: customer callback scheduled phone=+966595495451 agent user=fahad.alqahtani
+2026-12-01T17:10:00Z WS-IT-03 web-proxy: user=noura.aldosari src=10.8.74.80 GET https://intranet.local/portal 200
+2026-12-01T17:11:00Z WS-FIN-01 CRM: customer callback scheduled phone=+966 55 695 2459 agent user=khalid.aldosari
+2026-12-01T17:17:00Z WS-HR-07 web-proxy: user=mohammed.alotaibi src=10.231.21.225 GET https://intranet.local/portal 200
+2026-12-01T17:24:00Z WS-HR-07 CRM: customer callback scheduled phone=+966 57 061 6617 agent user=fahad.almutairi
+2026-12-01T17:28:00Z SRV-FILE-01 mail-gw: delivered message to mohammed.aldosari@company.sa from reem.alzahrani@company.sa
+2026-12-01T17:40:00Z WS-FIN-01 mail-gw: delivered message to mohammed.almutairi@company.sa from khalid.alqahtani@company.sa
+2026-12-01T17:47:00Z WS-HR-07 CRM: customer callback scheduled phone=+966516498423 agent user=khalid.alshehri
+2026-12-01T17:56:00Z WS-FIN-01 mail-gw: delivered message to noura.alqahtani@company.sa from abdullah.alharbi@company.sa
+2026-12-01T18:06:00Z SRV-FILE-01 CRM: customer callback scheduled phone=+966522927286 agent user=yousef.aldosari
+2026-12-01T18:17:00Z SRV-FILE-01 HR-App: employee record viewed national_id=1815589695 by user=abdullah.alzahrani src=10.142.234.58
+2026-12-01T18:21:00Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:03Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:06Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:09Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:12Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:15Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:18Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:21Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:24Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:27Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:30Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:33Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:36Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:21:39Z DC-01 sshd[4411]: Failed password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:22:00Z DC-01 sshd[4411]: Accepted password for user=mohammed.alghamdi from 45.109.235.77 port 22
+2026-12-01T18:23:00Z WS-FIN-01 HR-App: employee record viewed national_id=1379706058 by user=sara.alqahtani src=10.235.181.44
+2026-12-01T18:25:00Z FW-EDGE firewall: ALLOW src=10.142.148.224 user=fahad.alghamdi dst=203.73.128.138 dport=443 bytes_out=3624000000 note=upload contains customer phone=+966572409440 national_id=1186341838
+2026-12-01T18:35:00Z WS-HR-07 sshd[1715]: Accepted password for user=khalid.alshehri from 10.136.110.80 port 22
+2026-12-01T18:44:00Z DC-01 sshd[2621]: Accepted password for user=mohammed.alzahrani from 10.199.218.163 port 22
+2026-12-01T18:55:00Z WS-HR-07 web-proxy: user=abdullah.aldosari src=10.146.154.238 GET https://intranet.local/portal 200
+2026-12-01T19:07:00Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:03Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:06Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:09Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:12Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:15Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:18Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:21Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:07:24Z DC-01 sshd[4411]: Failed password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:08:00Z DC-01 sshd[4411]: Accepted password for user=yousef.alotaibi from 203.229.102.229 port 22
+2026-12-01T19:11:00Z WS-FIN-01 sshd[6589]: Accepted password for user=ahmed.alghamdi from 10.154.24.21 port 22
+2026-12-01T19:17:00Z WS-HR-07 mail-gw: delivered message to khalid.alharbi@company.sa from fahad.alqahtani@company.sa
+2026-12-01T19:20:00Z WS-FIN-01 HR-App: employee record viewed national_id=1527267988 by user=lama.almutairi src=10.26.185.39
+2026-12-01T19:24:00Z WS-IT-03 web-proxy: user=ahmed.alqahtani src=10.169.7.17 GET https://intranet.local/portal 200
+2026-12-01T19:29:00Z WS-IT-03 HR-App: employee record viewed national_id=2074419681 by user=khalid.alharbi src=10.125.127.42
