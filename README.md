@@ -1,4 +1,6 @@
-# ComplyLog — AI-Powered SIEM Privacy Dashboard
+﻿# ComplyLog — AI-Powered SIEM Privacy Dashboard
+
+![ComplyLog dashboard](dashboard.JPG)
 
 Security teams want LLMs to read their logs, but logs are full of personal data (IPs, usernames,
 emails, Saudi phone numbers, National IDs). ComplyLog tokenizes that data **before** the LLM call,
