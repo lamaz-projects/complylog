@@ -61,7 +61,7 @@ export it (or `pip install python-dotenv` and load it).
 > This tool reports technical safeguards. It does not certify legal compliance. Check article wording
 > against the official SDAIA text.
 
-## Known limits (good to mention in interviews)
+## Known limitations
 
 - Regex detectors miss formats they don't know; the second scan only catches what the detectors know.
 - The vault stores originals in plain SQLite. Next step: encrypt with `cryptography.fernet` and a key from an env var.
